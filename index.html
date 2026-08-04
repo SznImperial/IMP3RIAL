@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IMP3RIAL — digital room</title>
+  <meta name="description" content="A personal digital room. Not a portfolio. Sticky notes optional." />
+  <meta name="theme-color" content="#0c0b0a" />
+  <link rel="stylesheet" href="css/room.css" />
+</head>
+<body>
+  <header class="menubar">
+    <div class="menubar-left">
+      <a class="brand" href="index.html">IMP3RIAL <span>/ room</span></a>
+      <nav class="nav-pills" aria-label="Rooms">
+        <a href="index.html" class="active">home</a>
+        <a href="now.html">now</a>
+        <a href="log.html">log</a>
+        <a href="playground.html">playground</a>
+        <a href="dream.html">dream</a>
+        <a href="guestbook.html">guestbook</a>
+      </nav>
+    </div>
+    <div class="menubar-right">
+      <span class="mood-chip" id="mood-chip">building in public-ish</span>
+      <span class="status-dot" title="probably online"></span>
+      <time id="live-clock"></time>
+    </div>
+  </header>
+
+  <main class="desktop">
+    <nav class="mobile-nav" aria-label="Rooms mobile">
+      <a href="index.html" class="active">home</a>
+      <a href="now.html">now</a>
+      <a href="log.html">log</a>
+      <a href="playground.html">playground</a>
+      <a href="dream.html">dream</a>
+      <a href="guestbook.html">guestbook</a>
+    </nav>
+
+    <div class="room-grid">
+      <div class="stack">
+        <section class="window">
+          <div class="window-titlebar">
+            <div class="traffic" aria-hidden="true"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+            <span class="window-title">welcome.txt</span>
+          </div>
+          <div class="window-body">
+            <h1 class="greeting">hey — you found the <em>room</em>.</h1>
+            <p class="tagline">
+              Not a portfolio. Not a product page. Just a little digital space
+              for chess tilt, cube PBs, poker notes, and half-built languages.
+            </p>
+            <div class="currently" aria-label="Currently">
+              <div class="currently-row">
+                <span class="currently-label">playing</span>
+                <span class="currently-value" id="currently-playing">load a playlist in <strong>data/spotify.json</strong></span>
+              </div>
+              <div class="currently-row">
+                <span class="currently-label">reading</span>
+                <span class="currently-value">hand histories &amp; design essays in equal measure</span>
+              </div>
+              <div class="currently-row">
+                <span class="currently-label">obsessing</span>
+                <span class="currently-value">imp3 syntax · Italian traps · quieter F2L</span>
+              </div>
+              <div class="currently-row">
+                <span class="currently-label">status</span>
+                <span class="currently-value">site is a living thing · poke it · break it · leave a trace</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Spotify: set id in data/spotify.json -->
+        <section class="window spotify-widget">
+          <div class="window-titlebar">
+            <div class="traffic" aria-hidden="true"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+            <span class="window-title">spotify · now spinning</span>
+          </div>
+          <div class="window-body" id="spotify-mount">
+            <!-- filled by room.js -->
+          </div>
+        </section>
+
+        <section class="window">
+          <div class="window-titlebar">
+            <div class="traffic" aria-hidden="true"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+            <span class="window-title">stickies · do not file</span>
+          </div>
+          <div class="window-body">
+            <div class="stickies">
+              <div class="sticky y">
+                <h4>todo-ish</h4>
+                <p>Ship rooms before perfecting them. Perfection is a trap opening.</p>
+              </div>
+              <div class="sticky p">
+                <h4>reminder</h4>
+                <p>Study &gt; tilt. Write the hand down. Then go touch grass (optional).</p>
+              </div>
+              <div class="sticky b">
+                <h4>idea</h4>
+                <p>Idearoom + this desk = same energy. Windows inside windows.</p>
+              </div>
+              <div class="sticky g">
+                <h4>pb energy</h4>
+                <p>Quiet solves beat loud ones. Timer is in the playground.</p>
+              </div>
+              <div class="sticky y">
+                <h4>dream rig</h4>
+                <p>7800X3D + QD-OLED. ~₦3.3M optimized / ~₦4.0M premium. Not owned — just parked in the room.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="window">
+          <div class="window-titlebar">
+            <div class="traffic" aria-hidden="true"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+            <span class="window-title">desktop · shortcuts</span>
+          </div>
+          <div class="window-body">
+            <div class="desk-icons">
+              <a class="desk-icon" href="now.html">
+                <span class="glyph">📡</span>
+                now
+              </a>
+              <a class="desk-icon" href="log.html">
+                <span class="glyph">📓</span>
+                log
+              </a>
+              <a class="desk-icon" href="playground.html">
+                <span class="glyph">🕹️</span>
+                playground
+              </a>
+              <a class="desk-icon" href="dream.html">
+                <span class="glyph">🖥️</span>
+                dream rig
+              </a>
+              <a class="desk-icon" href="guestbook.html">
+                <span class="glyph">✍️</span>
+                guestbook
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="stack">
+        <section class="window terminal">
+          <div class="window-titlebar">
+            <div class="traffic" aria-hidden="true"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+            <span class="window-title">shell · imp3rial</span>
+          </div>
+          <div class="terminal-body" id="term-scroll">
+            <div id="term-out"></div>
+            <div class="term-prompt-row">
+              <span class="term-prompt">guest@room:~$</span>
+              <input
+                class="term-input"
+                id="term-input"
+                type="text"
+                spellcheck="false"
+                autocomplete="off"
+                aria-label="Terminal input"
+                placeholder="try help"
+              />
+            </div>
+            <p class="term-hint">↑↓ history · rooms · dream · whoami · status · secret</p>
+          </div>
+        </section>
+
+        <section class="window">
+          <div class="window-titlebar">
+            <div class="traffic" aria-hidden="true"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+            <span class="window-title">about.this.place</span>
+          </div>
+          <div class="window-body">
+            <p class="muted" style="margin-bottom: 10px;">
+              Built by hand. HTML, CSS, a sprinkle of JS. No framework, no CMS,
+              no “hire me” funnel. Just a room that can grow stickers over time.
+            </p>
+            <p class="muted" style="font-size: 13px;">
+              Easter eggs exist. The brand mark is clickable more than once.
+              The konami code still works in 2026. Obviously.
+            </p>
+            <div id="secret-room" class="secret-room">
+              <p class="page-kicker">back room</p>
+              <p style="margin-top: 8px;">
+                You weren’t supposed to find this on day one — but here we are.
+                Future shelves: webring links, time capsules, a real now-playing
+                feed, Idearoom demos. For now: you get bragging rights and a pinker accent.
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      visitors
+      <span class="hit-counter" id="hit-counter"></span>
+      · rearranged Aug 2026
+    </div>
+    <div>
+      <a href="log.html">log</a> ·
+      <a href="guestbook.html">sign the book</a> ·
+      hand-built, deliberately unfinished
+    </div>
+  </footer>
+
+  <script src="js/data-inline.js"></script>
+  <script src="js/room.js"></script>
+</body>
+</html>

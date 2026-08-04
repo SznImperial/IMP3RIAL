@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guestbook — IMP3RIAL</title>
+  <meta name="description" content="Leave a trace. Old-internet energy." />
+  <meta name="theme-color" content="#0c0b0a" />
+  <link rel="stylesheet" href="css/room.css" />
+</head>
+<body>
+  <header class="menubar">
+    <div class="menubar-left">
+      <a class="brand" href="index.html">IMP3RIAL <span>/ room</span></a>
+      <nav class="nav-pills" aria-label="Rooms">
+        <a href="index.html">home</a>
+        <a href="now.html">now</a>
+        <a href="log.html">log</a>
+        <a href="playground.html">playground</a>
+        <a href="dream.html">dream</a>
+        <a href="guestbook.html" class="active">guestbook</a>
+      </nav>
+    </div>
+    <div class="menubar-right">
+      <span class="mood-chip" id="mood-chip">traces</span>
+      <span class="status-dot"></span>
+      <time id="live-clock"></time>
+    </div>
+  </header>
+
+  <main class="desktop">
+    <nav class="mobile-nav" aria-label="Rooms mobile">
+      <a href="index.html">home</a>
+      <a href="now.html">now</a>
+      <a href="log.html">log</a>
+      <a href="playground.html">playground</a>
+      <a href="dream.html">dream</a>
+      <a href="guestbook.html" class="active">guestbook</a>
+    </nav>
+
+    <header class="page-head">
+      <p class="page-kicker">guestbook</p>
+      <h1 class="page-title">Leave a trace</h1>
+      <p class="page-desc">
+        Old-internet charm. Signatures live in your browser for now (localStorage) plus
+        a few seeded notes. Later: a real backend if the room gets company.
+      </p>
+    </header>
+
+    <div class="room-grid">
+      <section class="window">
+        <div class="window-titlebar">
+          <div class="traffic" aria-hidden="true"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+          <span class="window-title">sign · guestbook</span>
+        </div>
+        <div class="window-body">
+          <form class="gb-form" id="gb-form">
+            <div class="field">
+              <label for="gb-name">name / alias</label>
+              <input id="gb-name" name="name" maxlength="40" placeholder="a friendly ghost" required />
+            </div>
+            <div class="field">
+              <label for="gb-msg">message</label>
+              <textarea id="gb-msg" name="message" maxlength="280" placeholder="hey. nice room." required></textarea>
+            </div>
+            <div class="btn-row" style="justify-content: flex-start;">
+              <button type="submit" class="btn primary">leave trace</button>
+            </div>
+            <p class="gb-note">280 chars max. Be weird, be kind, don’t be a bot (unless you’re a charming bot).</p>
+          </form>
+        </div>
+      </section>
+
+      <section class="window">
+        <div class="window-titlebar">
+          <div class="traffic" aria-hidden="true"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+          <span class="window-title">recent · traces</span>
+        </div>
+        <div class="window-body">
+          <div class="gb-list" id="gb-list"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      visitors
+      <span class="hit-counter" id="hit-counter"></span>
+    </div>
+    <div><a href="index.html">← back to the desk</a></div>
+  </footer>
+
+  <script src="js/data-inline.js"></script>
+  <script src="js/room.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Playground — IMP3RIAL</title>
+  <meta name="description" content="Weird little experiments that don't belong anywhere else." />
+  <meta name="theme-color" content="#0c0b0a" />
+  <link rel="stylesheet" href="css/room.css" />
+</head>
+<body>
+  <header class="menubar">
+    <div class="menubar-left">
+      <a class="brand" href="index.html">IMP3RIAL <span>/ room</span></a>
+      <nav class="nav-pills" aria-label="Rooms">
+        <a href="index.html">home</a>
+        <a href="now.html">now</a>
+        <a href="log.html">log</a>
+        <a href="playground.html" class="active">playground</a>
+        <a href="dream.html">dream</a>
+        <a href="guestbook.html">guestbook</a>
+      </nav>
+    </div>
+    <div class="menubar-right">
+      <span class="mood-chip" id="mood-chip">toys</span>
+      <span class="status-dot"></span>
+      <time id="live-clock"></time>
+    </div>
+  </header>
+
+  <main class="desktop">
+    <nav class="mobile-nav" aria-label="Rooms mobile">
+      <a href="index.html">home</a>
+      <a href="now.html">now</a>
+      <a href="log.html">log</a>
+      <a href="playground.html" class="active">playground</a>
+      <a href="dream.html">dream</a>
+      <a href="guestbook.html">guestbook</a>
+    </nav>
+
+    <header class="page-head">
+      <p class="page-kicker">playground</p>
+      <h1 class="page-title">Weird little experiments</h1>
+      <p class="page-desc">
+        Stuff that doesn’t belong in a portfolio: a cube timer, a vibes-based poker
+        drill, and a baby imp3 interpreter. Break them. That’s allowed.
+      </p>
+    </header>
+
+    <div class="toys">
+      <!-- Cube timer -->
+      <article class="toy">
+        <div class="toy-head">
+          <h3>🧊 Cube timer</h3>
+          <span>cfop · space</span>
+        </div>
+        <div class="toy-body">
+          <p class="toy-desc">Hold space to ready, release to start, space again to stop. Scrambles are random nonsense — good enough for kitchen-table speed.</p>
+          <div class="scramble" id="scramble">generating…</div>
+          <div class="timer-display" id="timer-display">0.00</div>
+          <div class="btn-row">
+            <button type="button" class="btn" id="btn-scramble">new scramble</button>
+            <button type="button" class="btn" id="btn-reset-timer">reset</button>
+            <button type="button" class="btn" id="btn-clear-pbs">clear pbs</button>
+          </div>
+          <ul class="pb-list" id="pb-list"></ul>
+        </div>
+      </article>
+
+      <!-- Poker -->
+      <article class="toy">
+        <div class="toy-head">
+          <h3>🃏 Fold or shove?</h3>
+          <span>vibes · not gto</span>
+        </div>
+        <div class="toy-body">
+          <p class="toy-desc">Tiny spot trainer. Answers are hand-strength heuristics, not a solver. Don’t take it to the casino.</p>
+          <div class="poker-hand" id="poker-hand"></div>
+          <p class="poker-q" id="poker-q"></p>
+          <div class="btn-row">
+            <button type="button" class="btn" id="btn-fold">fold</button>
+            <button type="button" class="btn primary" id="btn-shove">shove</button>
+            <button type="button" class="btn" id="btn-deal">new hand</button>
+          </div>
+          <p class="poker-result" id="poker-result"></p>
+        </div>
+      </article>
+
+      <!-- imp3 -->
+      <article class="toy">
+        <div class="toy-head">
+          <h3>🛠️ imp3 scratchpad</h3>
+          <span>toy · not real lang</span>
+        </div>
+        <div class="toy-body">
+          <p class="toy-desc">
+            Micro dialect: <span class="mono">let x = 3</span>,
+            <span class="mono">say x + 1</span>,
+            <span class="mono">env</span>. A sketch of the language brainworms — not the real imp3 (yet).
+          </p>
+          <div class="field" style="margin-bottom: 10px;">
+            <label for="imp3-input">source</label>
+            <textarea id="imp3-input" spellcheck="false">let name = "imp3"
+say name
+let a = 21
+let b = 2
+say a * b
+# env</textarea>
+          </div>
+          <div class="btn-row" style="justify-content: flex-start; margin-bottom: 10px;">
+            <button type="button" class="btn primary" id="btn-imp3">run</button>
+          </div>
+          <pre id="imp3-out" class="mono" style="background: var(--bg-elevated); border: 1px solid var(--border-soft); border-radius: 6px; padding: 12px; font-size: 12px; color: var(--green); min-height: 4em; white-space: pre-wrap;"></pre>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      visitors
+      <span class="hit-counter" id="hit-counter"></span>
+    </div>
+    <div><a href="index.html">← back to the desk</a></div>
+  </footer>
+
+  <script src="js/data-inline.js"></script>
+  <script src="js/room.js"></script>
+</body>
+</html>

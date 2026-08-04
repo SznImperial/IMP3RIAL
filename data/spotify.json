@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "type": "playlist",
+  "id": "https://open.spotify.com/playlist/2dk3ye1eho7tQgtqVbZ2jV?si=f8a893366f984f6d",
+  "label": "on rotation",
+  "theme": "0",
+  "compact": true,
+  "note": "Paste a track/playlist/album ID below in id. type = track | playlist | album | episode"
+}

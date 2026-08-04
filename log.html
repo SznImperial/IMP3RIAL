@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Log — IMP3RIAL</title>
+  <meta name="description" content="Short freeform notes from the room." />
+  <meta name="theme-color" content="#0c0b0a" />
+  <link rel="stylesheet" href="css/room.css" />
+</head>
+<body>
+  <header class="menubar">
+    <div class="menubar-left">
+      <a class="brand" href="index.html">IMP3RIAL <span>/ room</span></a>
+      <nav class="nav-pills" aria-label="Rooms">
+        <a href="index.html">home</a>
+        <a href="now.html">now</a>
+        <a href="log.html" class="active">log</a>
+        <a href="playground.html">playground</a>
+        <a href="dream.html">dream</a>
+        <a href="guestbook.html">guestbook</a>
+      </nav>
+    </div>
+    <div class="menubar-right">
+      <span class="mood-chip" id="mood-chip">notes</span>
+      <span class="status-dot"></span>
+      <time id="live-clock"></time>
+    </div>
+  </header>
+
+  <main class="desktop">
+    <nav class="mobile-nav" aria-label="Rooms mobile">
+      <a href="index.html">home</a>
+      <a href="now.html">now</a>
+      <a href="log.html" class="active">log</a>
+      <a href="playground.html">playground</a>
+      <a href="dream.html">dream</a>
+      <a href="guestbook.html">guestbook</a>
+    </nav>
+
+    <header class="page-head">
+      <p class="page-kicker">log</p>
+      <h1 class="page-title">Short notes, no engine</h1>
+      <p class="page-desc">
+        Dated freeform entries. Not a blog platform — just a notebook that happens
+        to be public. Add stuff in <span class="mono">data/log.json</span>.
+      </p>
+    </header>
+
+    <section class="window">
+      <div class="window-titlebar">
+        <div class="traffic" aria-hidden="true"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+        <span class="window-title">entries.log</span>
+      </div>
+      <div class="window-body">
+        <div class="log-list" id="log-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      visitors
+      <span class="hit-counter" id="hit-counter"></span>
+    </div>
+    <div><a href="index.html">← back to the desk</a></div>
+  </footer>
+
+  <script src="js/data-inline.js"></script>
+  <script src="js/room.js"></script>
+</body>
+</html>

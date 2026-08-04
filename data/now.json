@@ -1,0 +1,54 @@
+{
+  "updated": "2026-08-04",
+  "items": [
+    {
+      "id": "music",
+      "icon": "🎵",
+      "label": "On repeat",
+      "main": "whatever is stuck in my head at 2am",
+      "note": "Swap this for a real track when the Spotify widget lands."
+    },
+    {
+      "id": "chess",
+      "icon": "♟️",
+      "label": "Chess",
+      "main": "Studying Italian Game traps",
+      "note": "Still walking into the Fried Liver like it's 1500."
+    },
+    {
+      "id": "poker",
+      "icon": "🃏",
+      "label": "Poker",
+      "main": "3-bet pots OOP",
+      "note": "Proud of a thin value river call last week. Still replaying it."
+    },
+    {
+      "id": "cube",
+      "icon": "🧊",
+      "label": "Rubik's",
+      "main": "PB hunting · CFOP",
+      "note": "Timer lives in the Playground. Beat the ghost."
+    },
+    {
+      "id": "building",
+      "icon": "🛠️",
+      "label": "Building",
+      "main": "imp3 language · Idearoom · this room",
+      "note": "Personal sites are better unfinished. This is proof."
+    },
+    {
+      "id": "dream",
+      "icon": "🖥️",
+      "label": "Dream rig",
+      "main": "Premium ~₦4.0M · Optimized ~₦3.3M",
+      "note": "7800X3D + QD-OLED. Not owned — just parked in /dream."
+    },
+    {
+      "id": "reading",
+      "icon": "📖",
+      "label": "Reading / watching",
+      "main": "Half a design essay, half a hand history",
+      "note": "Attention is a scarce resource. Currently wasting it well."
+    }
+  ]
+}

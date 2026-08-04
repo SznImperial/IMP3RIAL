@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Now — IMP3RIAL</title>
+  <meta name="description" content="What I'm into right now." />
+  <meta name="theme-color" content="#0c0b0a" />
+  <link rel="stylesheet" href="css/room.css" />
+</head>
+<body>
+  <header class="menubar">
+    <div class="menubar-left">
+      <a class="brand" href="index.html">IMP3RIAL <span>/ room</span></a>
+      <nav class="nav-pills" aria-label="Rooms">
+        <a href="index.html">home</a>
+        <a href="now.html" class="active">now</a>
+        <a href="log.html">log</a>
+        <a href="playground.html">playground</a>
+        <a href="dream.html">dream</a>
+        <a href="guestbook.html">guestbook</a>
+      </nav>
+    </div>
+    <div class="menubar-right">
+      <span class="mood-chip" id="mood-chip">currently</span>
+      <span class="status-dot"></span>
+      <time id="live-clock"></time>
+    </div>
+  </header>
+
+  <main class="desktop">
+    <nav class="mobile-nav" aria-label="Rooms mobile">
+      <a href="index.html">home</a>
+      <a href="now.html" class="active">now</a>
+      <a href="log.html">log</a>
+      <a href="playground.html">playground</a>
+      <a href="dream.html">dream</a>
+      <a href="guestbook.html">guestbook</a>
+    </nav>
+
+    <header class="page-head">
+      <p class="page-kicker">now</p>
+      <h1 class="page-title">What I’m into right now</h1>
+      <p class="page-desc">
+        A living status board — not a bio. Edit <span class="mono">data/now.json</span>
+        whenever the vibe shifts. Stale “now” pages are a crime.
+      </p>
+    </header>
+
+    <section class="window spotify-widget" style="margin-bottom: 18px; max-width: 520px;">
+      <div class="window-titlebar">
+        <div class="traffic" aria-hidden="true"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+        <span class="window-title">spotify · on rotation</span>
+      </div>
+      <div class="window-body" id="spotify-mount"></div>
+    </section>
+
+    <div class="now-grid" id="now-grid">
+      <!-- filled by room.js -->
+    </div>
+    <p class="now-updated" id="now-updated"></p>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      visitors
+      <span class="hit-counter" id="hit-counter"></span>
+    </div>
+    <div><a href="index.html">← back to the desk</a></div>
+  </footer>
+
+  <script src="js/data-inline.js"></script>
+  <script src="js/room.js"></script>
+</body>
+</html>
